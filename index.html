@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DarkChai · premium cafe</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-mug-hot"></i>
+      <span>DarkCafe</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+      <div class="cart-icon"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">3</span></div>
+      <div class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <span class="badge"><i class="fa-solid fa-fire"></i> Freshly brewed · strong & desi</span>
+      <h1><i class="fa-solid fa-mug-saucer"></i> Premium Chai <br>& bold coffee experience</h1>
+      <p class="hero-desc">Garam chai, filter coffee, crispy samosa & chai‑side snacks — served with a dark aesthetic
+        vibe.</p>
+      <div class="feature-grid">
+        <div class="feature-item"><i class="fa-solid fa-leaf"></i> <span>Organic leaves</span></div>
+        <div class="feature-item"><i class="fa-solid fa-truck"></i> <span>Free delivery</span></div>
+        <div class="feature-item"><i class="fa-solid fa-star"></i> <span>50+ flavors</span></div>
+        <div class="feature-item"><i class="fa-solid fa-clock"></i> <span>6AM–12AM</span></div>
+      </div>
+      <div class="hero-buttons">
+        <button class="btn-primary"><i class="fa-solid fa-cart-shopping"></i> Order now</button>
+        <button class="btn-outline"><i class="fa-solid fa-receipt"></i> View menu</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="glass-card">
+        <img class="main-img" src="image/main.jpg" alt="chai">
+        <div style="margin-top:1rem; text-align:left;">
+          <p style="color:#ffb347;"><i class="fa-regular fa-clock"></i> today’s special</p>
+          <h4 style="font-size:1.4rem;">Masala cutting chai</h4>
+          <p style="color:#aaa;">with ginger & cardamom</p>
+        </div>
+      </div>
+      <div class="glass-card" style="padding:1.2rem;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:1rem;">
+          <h4 style="color:#ffb347"><i class="fa-solid fa-bolt"></i> quick bites</h4><span
+            style="background:#ff8c42; color:#000; padding:0.2rem 1rem; border-radius:40px;">₹99/-</span>
+        </div>
+        <div class="snack-grid">
+          <div class="snack-item"><i class="fa-solid fa-bread-slice"></i>
+            <p>Bun Maska</p><span>+ chai</span>
+          </div>
+          <div class="snack-item"><i class="fa-solid fa-egg"></i>
+            <p>Bread Pakora</p><span>crispy</span>
+          </div>
+          <div class="snack-item"><i class="fa-solid fa-cookie"></i>
+            <p>Biscuit</p><span>hide & seek</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPROVED MENU SECTION (cards & buttons) -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2 class="section-title">Our <span>Menu</span></h2>
+      <div class="menu-grid">
+        <!-- card 1 -->
+        <div class="menu-card">
+          <img src="image/MasalaChai.jpg"
+            alt="Masala Chai">
+          <h3>Masala Chai</h3>
+          <div class="price">₹149</div>
+          <p>Traditional Indian tea with ginger, cardamom & cloves.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+        <!-- card 2 -->
+        <div class="menu-card">
+          <img src="image/Chai.avif"
+            alt="Filter Coffee">
+          <h3>Filter Coffee</h3>
+          <div class="price">₹179</div>
+          <p>South Indian style decoction, strong & aromatic.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+        <!-- card 3 -->
+        <div class="menu-card">
+          <img src="image/ColdBrew.jpg"
+            alt="Cold Brew">
+          <h3>Cold Brew</h3>
+          <div class="price">₹199</div>
+          <p>12-hour steeped, served with ice & caramel.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+        <!-- card 4 -->
+        <div class="menu-card">
+          <img src="image/image.png"
+            alt="Samosas">
+          <h3>Samosas (2pcs)</h3>
+          <div class="price">₹99</div>
+          <p>Crispy pastry filled with spiced potatoes & peas.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+        <!-- card 5 -->
+        <div class="menu-card">
+          <img src="image/BunMaska.png"
+            alt="Bun Maska">
+          <h3>Bun Maska</h3>
+          <div class="price">₹69</div>
+          <p>Soft bun slathered with butter, perfect with chai.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+        <!-- card 6 -->
+        <div class="menu-card">
+          <img src="image/ChocoBrownie.png"
+            alt="Brownie">
+          <h3>Choco Brownie</h3>
+          <div class="price">₹129</div>
+          <p>Gooey chocolate brownie with walnut topping.</p>
+          <button class="card-btn"><i class="fa-solid fa-plus"></i> Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>DarkCafe</span></h2>
+      <div class="about-content">
+        <div class="about-text">
+          <h3><i class="fa-solid fa-mug-hot"></i> where chai meets vibe</h3>
+          <p>Born from a love for strong chai and late-night conversations, DarkCafe brings you the perfect blend of
+            premium tea, bold coffee, and crispy snacks. Our ingredients are ethically sourced, and every cup is brewed
+            with passion.</p>
+          <p><i class="fa-solid fa-check-circle"></i> Open daily 6am – 1am<br>
+            <i class="fa-solid fa-check-circle"></i> Live acoustic nights every Friday<br>
+            <i class="fa-solid fa-check-circle"></i> Free WiFi & comfy corners
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="image/cafe.avif"
+            alt="cafe interior">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / CONTACT -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>DarkCafe</h4>
+        <p><i class="fa-solid fa-location-dot"></i> 42, Park Street, Kolkata</p>
+        <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fa-solid fa-envelope"></i> brew@darkcafe.in</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon–Fri: 6am – 12am</p>
+        <p>Sat–Sun: 6am – 1am</p>
+        <p><i class="fa-regular fa-clock"></i> Breakfast: 6am–11am</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <a href="#menu">Menu</a>
+        <a href="#about">Our story</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Franchise</a>
+      </div>
+      <div class="footer-col">
+        <h4>Chai - social</h4>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <p style="margin-top:1.5rem;"><i class="fa-regular fa-credit-card"></i> Pay via UPI, cards</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2026 DarkCafe — premium chai & coffee. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
